@@ -10,10 +10,13 @@ You can see various things like:
 - Commands override 
 - Model Override
 - Event definition 
+
 https://github.com/alecslupu-pfa/decidim-module-custom_proposal_states/tree/release/0.27-stable
 
-To see cell overriding : 
+To see cell overriding
+
 https://github.com/alecslupu-pfa/decidim-budget_category_voting
 
 How to handle Guest meetings / inspiration for Guest proposal voting
+
 https://github.com/alecslupu-pfa/guest-meeting-registration
